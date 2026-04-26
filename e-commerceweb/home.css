@@ -1,0 +1,96 @@
+body{
+margin:0px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color:white;
+    /* box-shadow: 1px 1px 20px 1px black; */
+    position: sticky;
+    top:0;
+    left:0;
+}
+nav img{
+    width:100px;
+    height:100px;
+}
+nav ul{
+    list-style-type:none;
+    display:flex;
+    gap:30px;
+    align-items: center;
+    text-transform: uppercase;
+    color:black;  
+    padding:0;
+}
+nav ul li{
+    text-decoration: none;
+}
+nav button{
+    width:100px;
+    height:50px;
+    background-color:#000099;
+    border:none;
+    margin:30px;
+    border-radius:10px;
+    font-size:20px;
+}
+
+#firstsec{
+background-image: url("front.jpg");
+width:100%;
+height:500px;
+background-size: cover;
+margin:0;
+padding:0;
+}
+#p1{
+ font-size:50px;
+ font-weight: bolder;
+ font-family: Arial, Helvetica, sans-serif;
+ color: aliceblue;
+ margin:0;
+ padding:50px;
+ padding-top:200px;
+}
+#p2{
+    font-size:30px;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+    margin:0;
+    padding-left:50px;
+    /* padding-top:10px; */
+   }
+
+#btn1{
+    margin:50px 0 0 50px;
+    background-color:aliceblue;
+    width:100px;
+    height:50px;
+    border:none;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+}
+#btn2{
+    background-color:aliceblue;
+    width:100px;
+    height:50px;
+    border:none;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    margin:0 0 0 20px;
+}
+#btn1:hover{
+    color:aliceblue;
+    background: none;
+    border: 1px solid white;
+}
+#btn2:hover{
+    color:aliceblue;
+    background: none;
+    border: 1px solid white;
+}
+
+
+   
